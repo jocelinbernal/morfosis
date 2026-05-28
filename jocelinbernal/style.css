@@ -1,0 +1,86 @@
+
+body
+    ´background-color: #ffffff;
+    
+
+
+
+
+
+
+    headerñ{
+        background-color: rgb(74, 71, 71)
+        color:darkred;
+        text-align: center;
+        padding: 30px 20 px;
+        border-botton: 3px solid 
+    }
+
+
+    header .logo{
+        max-width: 100px;
+        margin-bottom: 10px;
+        display: block;
+        margin-bottom: auto;
+    }
+
+
+    header h1{
+        margin: 0;
+        font-size: 2.0ren;
+        text-transform: uppercase;
+        letter-spacing: 5px;
+    }
+
+
+    header p{
+        color: beige;
+        font-style: italic;
+        font-size: 1.1rem;
+        margin-top: 5px;
+    }
+
+
+    main{
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+
+    main section{
+        background-color: rgb(23, 23, 23);
+        padding: 25px;
+        margin-bottom: 30px;
+        border-radius: 8px;
+        border-left: 5px;
+        box-shadow: 0 4px 10 px rgba(0, 0, 0.7); 
+        overflow: hidden;
+    }
+
+
+
+
+
+
+
+
+
+    main section ing{
+        max-width: 100%;
+        height:auto;
+        display: block;
+        margin: 20px;
+        border: 2px solidcolor;
+        border-radius: 4px;
+    }
+
+    #carouselExample{
+        max-width: 60%;
+        margin: 0
+
+    }
+footer ul
+    list-style-type: none;
+    color: #ccccc
+    padding-
